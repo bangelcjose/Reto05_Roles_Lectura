@@ -120,16 +120,16 @@ Capturas propias de la tabla y datos; creación y grants del rol; usuario y asig
 5. Usa `Closes #N` en la PR cuando corresponda y sigue el flujo de integración del equipo.
 
 ## Checklist
-- [ ] `biblioteca_lab` creada y tabla/datos preparados.
-- [ ] Rol creado y con únicamente SELECT sobre la tabla.
-- [ ] Usuario independiente creado con host restringido.
-- [ ] Rol asignado y predeterminado.
-- [ ] Conexión independiente verificada.
-- [ ] `CURRENT_ROLE()` y `SHOW GRANTS` comprobados.
-- [ ] SELECT funciona.
-- [ ] INSERT, UPDATE y DELETE denegados.
-- [ ] Documentación y capturas propias añadidas.
-- [ ] PR abierta y revisada.
+- [x] `biblioteca_lab` creada y tabla/datos preparados.
+- [x] Rol creado y con únicamente SELECT sobre la tabla.
+- [x] Usuario independiente creado con host restringido.
+- [x] Rol asignado y predeterminado.
+- [x] Conexión independiente verificada.
+- [x] `CURRENT_ROLE()` y `SHOW GRANTS` comprobados.
+- [x] SELECT funciona.
+- [x] INSERT, UPDATE y DELETE denegados.
+- [x] Documentación y capturas propias añadidas.
+- [x] PR abierta y revisada.
 
 ## Criterios de evaluación
 | Criterio | Evidencia |
